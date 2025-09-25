@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <form action='#'>
+            <div><label>1. 이름을 작성해주세요.</label><br/>
+            <input type="text" />
+            </div><br/>
+            <div>
+            <label>2. 학번을 작성해주세요.</label><br/>
+            <input type="text" />
+            </div><br/>
+            <div>
+            <label>3. 현재 회원 등급을 선택해주세요.</label><br/>
+            <input type="radio" id="associate" name="member" value="associate"/>
+            <label for="associate">준회원</label>
+            <input type="radio" id="regular" name="member" value="regular"/>
+            <label for="regular">정회원</label>
+            <input type="radio" id="inactive" name="member" value="inactive"/>
+            <label for="inactive">휴회원</label>
+            </div><br/>
+            <div>
+            <label>4. 본인이 관심있는 분야를 모두 선택해주세요.</label><br/>
+            <input type="checkbox" id="frontend" name="field" value="frontend"/>
+            <label for="frontend">프론트엔트 프로그래밍</label>
+            <input type="checkbox" id="backend" name="field" value="backend"/>
+            <label for="backend">백엔드 프로그래밍</label>
+            <input type="checkbox" id="crawling" name="field" value="crawling"/>
+            <label for="crawling">웹 크롤링</label>
+            <input type="checkbox" id="security" name="field" value="security"/>
+            <label for="security">웹 보안</label>
+            <input type="checkbox" id="etc" name="field" value="etc"/>
+            <label for="etc">기타</label>
+            <input type="text"><br/>
+            </div><br/>
+            <div>
+            <label for="feedback">5. 2020년 봄학기 KWEB 스터디에 대한 전반적인 평가와 피드백을 작성해주세요.</label><br/>
+            <textarea id="feedback"></textarea><br/>
+            </div>
+            <button type="submit">제출</button>
+        </form>
+    </body>
