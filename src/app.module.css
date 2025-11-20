@@ -1,0 +1,7 @@
+.todo {
+    margin-bottom: 5px;
+}
+
+.todo > span {
+    margin-right: 10px;
+}
